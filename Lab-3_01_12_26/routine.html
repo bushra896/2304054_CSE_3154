@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RUET ETE Class Routine</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background: white;
+        color: black;
+        margin: 20px;
+    }
+
+    .container {
+        max-width: 1400px;
+        margin: auto;
+    }
+
+    h2, h3 {
+        text-align: center;
+        margin: 5px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    h3 {
+        font-size: 17px;
+        font-weight: normal;
+    }
+
+    .subtitle {
+        text-align: center;
+        font-size: 18px;
+        font-weight: bold;
+        margin: 12px 0 25px;
+    }
+
+    .table-wrapper {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    table {
+        width: 100%;
+        min-width: 1050px;
+        border-collapse: collapse;
+        table-layout: fixed;
+    }
+
+    th, td {
+        border: 1px solid black;
+        text-align: center;
+        vertical-align: middle;
+        padding: 10px 5px;
+        font-size: 13px;
+    }
+
+    th {
+        font-weight: bold;
+        height: 65px;
+    }
+
+    .day {
+        font-weight: bold;
+        width: 95px;
+    }
+
+    td {
+        height: 115px;
+    }
+
+    .empty {
+        background: white;
+    }
+
+    .class-name {
+        font-weight: bold;
+        font-size: 14px;
+    }
+
+    .teacher {
+        font-size: 12px;
+        margin-top: 5px;
+    }
+
+    .room {
+        font-size: 12px;
+        margin-top: 4px;
+    }
+
+    .legend {
+        margin-top: 20px;
+        text-align: center;
+        font-size: 13px;
+    }
+
+    @media print {
+        body {
+            margin: 5mm;
+        }
+
+        table {
+            min-width: 0;
+        }
+
+        th, td {
+            padding: 6px 3px;
+            font-size: 10px;
+        }
+
+        .class-name {
+            font-size: 11px;
+        }
+
+        .teacher, .room {
+            font-size: 9px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Rajshahi University of Engineering & Technology</h2>
+
+    <h3>Department of Electronics & Telecommunication Engineering</h3>
+
+    <div class="subtitle">
+        Class Routine – ODD Semester (23 Series)
+    </div>
+
+    <div class="table-wrapper">
+
+    <table>
+
+        <thead>
+            <tr>
+                <th class="day">DAY</th>
+                <th>1st<br>8:00 – 8:50</th>
+                <th>2nd<br>8:50 – 9:40</th>
+                <th>3rd<br>9:40 – 10:30</th>
+                <th>4th<br>10:50 – 11:40</th>
+                <th>5th<br>11:40 – 12:30</th>
+                <th>6th<br>12:30 – 1:20</th>
+                <th>7th<br>2:30 – 3:20</th>
+                <th>8th<br>3:20 – 4:10</th>
+                <th>9th<br>4:10 – 5:00</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+        <!-- SATURDAY -->
+        <tr>
+            <td class="day">SATURDAY</td>
+
+            <td colspan="3">
+                <div class="class-name">Communication Lab</div>
+                <b>ETE 3112</b>
+                <div class="teacher">Sharaf Tasnim</div>
+            </td>
+
+            <td>
+                <div class="class-name">ETE 3115</div>
+                Numerical Methods in Engineering
+                <div class="room">R301</div>
+                <div class="teacher">Hasan Sarker</div>
+            </td>
+
+            <td>
+                <div class="class-name">ETE 3117</div>
+                Control System
+                <div class="room">R301</div>
+                <div class="teacher">Farzana Akter</div>
+            </td>
+
+            <td>
+                <div class="class-name">ETE 3113</div>
+                Microwave Engineering
+                <div class="room">R301</div>
+                <div class="teacher">
+                    Dr. Md. Yeakub Ali / Sharaf Tasnim
+                </div>
+            </td>
+
+            <td colspan="3">
+                <div class="class-name">Antenna Lab</div>
+                <b>ETE 3114</b>
+                <div class="teacher">Dr. Md. Yeakub Ali</div>
+            </td>
+        </tr>
+
+        <!-- SUNDAY -->
+        <tr>
+            <td class="day">SUNDAY</td>
+
+            <td>
+                <div class="class-name">ETE 3113</div>
+                Microwave Engineering
+                <div class="room">R302</div>
+                <div class="teacher">
+                    Dr. Md. Yeakub Ali / Sharaf Tasnim
+                </div>
+            </td>
+
+            <td>
+                <div class="class-name">EEE 3153</div>
+                Power System
+                <div class="room">R302</div>
+                <div class="teacher">Md. Mahmudul Hasan</div>
+            </td>
+
+            <td>
+                <div class="class-name">ETE 3111</div>
+                Digital Communication
+                <div class="room">R302</div>
+                <div class="teacher">Sharaf Tasnim</div>
+            </td>
+
+            <td colspan="3">
+                <div class="class-name">Computer Lab / DSP Lab</div>
+                ETE 3116 / ETE 3118
+                <div class="teacher">
+                    Hasan Sarker / Farzana Akter
+                </div>
+            </td>
+
+            <td colspan="3" class="empty"></td>
+        </tr>
+
+        <!-- MONDAY -->
+        <tr>
+            <td class="day">MONDAY</td>
+
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+
+            <td>
+                <div class="class-name">ETE 3111</div>
+                Digital Communication
+                <div class="room">R302</div>
+                <div class="teacher">Sharaf Tasnim</div>
+            </td>
+
+            <td>
+                <div class="class-name">ETE 3115</div>
+                Numerical Methods in Engineering
+                <div class="room">R302</div>
+                <div class="teacher">Hasan Sarker</div>
+            </td>
+
+            <td>
+                <div class="class-name">EEE 3153</div>
+                Power System
+                <div class="room">R302</div>
+                <div class="teacher">Md. Mahmudul Hasan</div>
+            </td>
+
+            <td colspan="3" class="empty"></td>
+        </tr>
+
+        <!-- TUESDAY -->
+        <tr>
+            <td class="day">TUESDAY</td>
+
+            <td class="empty"></td>
+            <td class="empty"></td>
+            <td class="empty"></td>
+
+            <td>
+                <div class="class-name">ETE 3115</div>
+                Numerical Methods in Engineering
+                <div class="room">R304</div>
+                <div class="teacher">Hasan Sarker</div>
+            </td>
+
+            <td>
+                <div class="class-name">ETE 3111</div>
+                Digital Communication
+                <div class="room">R304</div>
+                <div class="teacher">Sharaf Tasnim</div>
+            </td>
+
+            <td>
+                <div class="class-name">ETE 3117</div>
+                Control System
+                <div class="room">R304</div>
+                <div class="teacher">Farzana Akter</div>
+            </td>
+
+            <td colspan="3">
+                <div class="class-name">Computer Lab</div>
+                <b>CSE 3154</b>
+                <div>Web Programming</div>
+                <div class="teacher">Md. Rakibul Islam</div>
+            </td>
+        </tr>
+
+        <!-- WEDNESDAY -->
+        <tr>
+            <td class="day">WEDNESDAY</td>
+
+            <td colspan="3">
+                <div class="class-name">DSP Lab</div>
+                <b>EEE 3154</b>
+                <div class="teacher">Md. Mahmudul Hasan</div>
+            </td>
+
+            <td>
+                <div class="class-name">ETE 3117</div>
+                Control System
+                <div class="room">R303</div>
+                <div class="teacher">Farzana Akter</div>
+            </td>
+
+            <td>
+                <div class="class-name">EEE 3153</div>
+                Power System
+                <div class="room">R303</div>
+                <div class="teacher">Md. Mahmudul Hasan</div>
+            </td>
+
+            <td>
+                <div class="class-name">ETE 3113</div>
+                Microwave Engineering
+                <div class="room">R303</div>
+                <div class="teacher">
+                    Dr. Md. Yeakub Ali / Sharaf Tasnim
+                </div>
+            </td>
+
+            <td colspan="3" class="empty"></td>
+        </tr>
+
+        </tbody>
+
+    </table>
+
+    </div>
+</div>
+
+</body>
+</html>
